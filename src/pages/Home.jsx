@@ -1,0 +1,85 @@
+
+import { Link } from "react-router-dom";
+
+function Home() {
+  return (
+    <main className="bg-[#090909] text-white">
+
+      <section className="relative min-h-[650px] flex items-center px-6 md:px-20">
+
+        <img
+          src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=90"
+          className="absolute inset-0 w-full h-full object-cover opacity-30"
+          alt="Premium avtomobil"
+        />
+
+        <div className="absolute inset-0 bg-gradient-to-r from-black via-black/70 to-transparent" />
+
+        <div className="relative z-10 max-w-3xl">
+
+          <p className="text-yellow-400 tracking-[5px] mb-7 font-bold">
+            PREMIUM AUTO SERVICE
+          </p>
+
+          <h1 className="text-5xl md:text-7xl font-black leading-tight">
+            AVTOMOBILINGIZ
+            <span className="block text-yellow-400">
+              BIZ BILAN
+            </span>
+            ISHONCHLI.
+          </h1>
+
+          <p className="text-gray-300 mt-7 text-lg max-w-xl">
+            Avtomobilingiz uchun professional diagnostika,
+            ta'mirlash va sifatli xizmatlar.
+          </p>
+
+          <div className="flex gap-4 mt-10 flex-wrap">
+
+            <Link to="/contact"
+              className="bg-yellow-400 text-black px-8 py-4 font-bold hover:bg-yellow-300 transition">
+              Xizmatga yozilish →
+            </Link>
+
+            <Link to="/services"
+              className="border border-white/40 px-8 py-4 hover:border-yellow-400 hover:text-yellow-400 transition">
+              Xizmatlarimiz
+            </Link>
+
+          </div>
+        </div>
+      </section>
+
+      <section className="py-24 px-6 md:px-20">
+
+        <p className="text-yellow-400 text-center tracking-[4px]">
+          AUTO MASTER
+        </p>
+
+        <h2 className="text-4xl font-black text-center mt-4 mb-14">
+          NEGA AYNAN <span className="text-yellow-400">BIZ?</span>
+        </h2>
+
+        <div className="grid md:grid-cols-3 gap-7">
+
+          {[
+            ["01", "Professional ustalar", "Avtomobilingizga malakali xizmat."],
+            ["02", "Zamonaviy texnologiya", "Yangi diagnostika uskunalari."],
+            ["03", "Ishonchli xizmat", "Sifat va mijozlar mamnuniyati."]
+          ].map((item) => (
+            <div key={item[0]}
+              className="bg-[#151515] border border-white/10 p-9 hover:border-yellow-400 transition">
+              <h3 className="text-4xl font-black text-yellow-400">{item[0]}</h3>
+              <h4 className="text-xl font-bold mt-6">{item[1]}</h4>
+              <p className="text-gray-400 mt-4">{item[2]}</p>
+            </div>
+          ))}
+
+        </div>
+      </section>
+
+    </main>
+  );
+}
+
+export default Home;

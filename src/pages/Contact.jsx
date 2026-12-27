@@ -1,0 +1,26 @@
+
+function Contact() {
+  return (
+    <main className="bg-[#090909] text-white min-h-screen px-6 md:px-20 py-24">
+
+      <p className="text-yellow-400 tracking-[4px]">ALOQA</p>
+
+      <h1 className="text-5xl md:text-6xl font-black mt-6">
+        BIZ BILAN <span className="text-yellow-400">BOG'LANING.</span>
+      </h1>
+
+      <div className="max-w-2xl mt-14 bg-[#151515] border border-white/10 p-8">
+
+        <h2 className="text-2xl font-bold mb-8">Bizning ma'lumotlar</h2>
+
+        <p className="text-gray-400 mb-6">📞 Telefon: +998 XX XXX XX XX</p>
+        <p className="text-gray-400 mb-6">📍 Manzil: Servis manzili</p>
+        <p className="text-gray-400">🕒 Ish vaqti: 09:00 – 20:00</p>
+
+      </div>
+
+    </main>
+  );
+}
+
+export default Contact;
