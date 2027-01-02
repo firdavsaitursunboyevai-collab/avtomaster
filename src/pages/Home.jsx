@@ -5,7 +5,7 @@ function Home() {
   return (
     <main className="bg-[#090909] text-white">
 
-      <section className="relative min-h-[650px] flex items-center px-6 md:px-20">
+      <section className="relative min-h-[560px] md:min-h-[650px] flex items-center px-4 sm:px-6 md:px-20 py-16 md:py-0">
 
         <img
           src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=2000&q=90"
@@ -17,11 +17,11 @@ function Home() {
 
         <div className="relative z-10 max-w-3xl">
 
-          <p className="text-yellow-400 tracking-[5px] mb-7 font-bold">
+          <p className="text-yellow-400 text-xs sm:text-sm tracking-[3px] sm:tracking-[5px] mb-5 sm:mb-7 font-bold">
             PREMIUM AUTO SERVICE
           </p>
 
-          <h1 className="text-5xl md:text-7xl font-black leading-tight">
+          <h1 className="text-[2.5rem] leading-[1.05] sm:text-5xl md:text-7xl font-black">
             AVTOMOBILINGIZ
             <span className="block text-yellow-400">
               BIZ BILAN
@@ -29,20 +29,20 @@ function Home() {
             ISHONCHLI.
           </h1>
 
-          <p className="text-gray-300 mt-7 text-lg max-w-xl">
+          <p className="text-gray-300 mt-6 sm:mt-7 text-base sm:text-lg max-w-xl">
             Avtomobilingiz uchun professional diagnostika,
             ta'mirlash va sifatli xizmatlar.
           </p>
 
-          <div className="flex gap-4 mt-10 flex-wrap">
+          <div className="flex gap-3 sm:gap-4 mt-8 sm:mt-10 flex-col sm:flex-row">
 
             <Link to="/contact"
-              className="bg-yellow-400 text-black px-8 py-4 font-bold hover:bg-yellow-300 transition">
+              className="bg-yellow-400 text-black px-6 sm:px-8 py-4 text-center font-bold hover:bg-yellow-300 transition">
               Xizmatga yozilish →
             </Link>
 
             <Link to="/services"
-              className="border border-white/40 px-8 py-4 hover:border-yellow-400 hover:text-yellow-400 transition">
+              className="border border-white/40 px-6 sm:px-8 py-4 text-center hover:border-yellow-400 hover:text-yellow-400 transition">
               Xizmatlarimiz
             </Link>
 
@@ -50,13 +50,13 @@ function Home() {
         </div>
       </section>
 
-      <section className="py-24 px-6 md:px-20">
+      <section className="py-16 sm:py-20 md:py-24 px-4 sm:px-6 md:px-20">
 
         <p className="text-yellow-400 text-center tracking-[4px]">
           AUTO MASTER
         </p>
 
-        <h2 className="text-4xl font-black text-center mt-4 mb-14">
+        <h2 className="text-3xl sm:text-4xl font-black text-center mt-4 mb-10 sm:mb-14">
           NEGA AYNAN <span className="text-yellow-400">BIZ?</span>
         </h2>
 

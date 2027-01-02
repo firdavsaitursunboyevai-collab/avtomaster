@@ -3,11 +3,11 @@ import { Link } from "react-router-dom";
 
 function Services() {
   return (
-    <main className="bg-[#090909] text-white min-h-screen px-6 md:px-20 py-24">
+    <main className="bg-[#090909] text-white min-h-screen px-4 sm:px-6 md:px-20 py-16 sm:py-20 md:py-24">
 
       <p className="text-yellow-400 tracking-[4px]">XIZMATLARIMIZ</p>
 
-      <h1 className="text-5xl font-black mt-5 mb-14">
+      <h1 className="text-4xl sm:text-5xl font-black mt-5 mb-10 sm:mb-14">
         BIZNING <span className="text-yellow-400">XIZMATLAR</span>
       </h1>
 
