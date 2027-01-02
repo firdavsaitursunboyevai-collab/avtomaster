@@ -62,18 +62,23 @@ function Home() {
 
         <div className="grid md:grid-cols-3 gap-7">
 
-          {[
-            ["01", "Professional ustalar", "Avtomobilingizga malakali xizmat."],
-            ["02", "Zamonaviy texnologiya", "Yangi diagnostika uskunalari."],
-            ["03", "Ishonchli xizmat", "Sifat va mijozlar mamnuniyati."]
-          ].map((item) => (
-            <div key={item[0]}
-              className="bg-[#151515] border border-white/10 p-9 hover:border-yellow-400 transition">
-              <h3 className="text-4xl font-black text-yellow-400">{item[0]}</h3>
-              <h4 className="text-xl font-bold mt-6">{item[1]}</h4>
-              <p className="text-gray-400 mt-4">{item[2]}</p>
-            </div>
-          ))}
+          <div className="bg-[#151515] border border-white/10 p-9 hover:border-yellow-400 transition">
+            <h3 className="text-4xl font-black text-yellow-400">01</h3>
+            <h4 className="text-xl font-bold mt-6">Professional ustalar</h4>
+            <p className="text-gray-400 mt-4">Avtomobilingizga malakali xizmat.</p>
+          </div>
+
+          <div className="bg-[#151515] border border-white/10 p-9 hover:border-yellow-400 transition">
+            <h3 className="text-4xl font-black text-yellow-400">02</h3>
+            <h4 className="text-xl font-bold mt-6">Zamonaviy texnologiya</h4>
+            <p className="text-gray-400 mt-4">Yangi diagnostika uskunalari.</p>
+          </div>
+
+          <div className="bg-[#151515] border border-white/10 p-9 hover:border-yellow-400 transition">
+            <h3 className="text-4xl font-black text-yellow-400">03</h3>
+            <h4 className="text-xl font-bold mt-6">Ishonchli xizmat</h4>
+            <p className="text-gray-400 mt-4">Sifat va mijozlar mamnuniyati.</p>
+          </div>
 
         </div>
       </section>

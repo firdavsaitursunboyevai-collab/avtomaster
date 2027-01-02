@@ -13,9 +13,9 @@ function Contact() {
 
         <h2 className="text-2xl font-bold mb-8">Bizning ma'lumotlar</h2>
 
-        <p className="text-gray-400 mb-6">📞 Telefon: +998 91 775 13 13</p>
-        <p className="text-gray-400 mb-6">📍 Manzil: gazalkent shahri oqtosh zapravka</p>
-        <p className="text-gray-400">🕒 Ish vaqti: 09:00 – 20:00</p>
+        <p className="text-gray-400 mb-6"> Telefon: +998 91 775 13 13</p>
+        <p className="text-gray-400 mb-6"> Manzil: gazalkent shahri oqtosh zapravka</p>
+        <p className="text-gray-400"> Ish vaqti: 09:00 – 20:00</p>
 
       </div>
 
